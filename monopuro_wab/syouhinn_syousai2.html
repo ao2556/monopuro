@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Klee+One&family=Shippori+Mincho&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
+    <title>文学世界道先案内人</title>
+</head>
+<body id="syouhinn2">
+    <div id="loading">
+        <div class="loading_inner">
+            <p>読み込み中</p>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+    <header>
+        <!--ハンバーガー-->
+        <div class="top_menu">
+            <button class="hamburger-menu"
+                aria-label="メニューを開く"
+                aria-expanded="false"
+                aria-controls="global-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="globale_menu" class="globale_menu">
+                <ul>
+                    <li><a href="index.html">目録</a></li>
+                    <li><a href="news.html">お知らせ</a></li>
+                    <li><a href="honndana.html">本棚</a></li>
+                    <li><a href="annnaininn.html">案内人紹介</a></li>
+                    <li><a href="syouhinn.html">お土産</a></li>
+                    <li><a href="kaginokakattaheya.html">鍵のかかった部屋</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="top_kotei">
+            <a href="index.html"><img src="../images/logo.png" alt="文学世界道先案内人"></a>
+        </div>
+        <div class="syouhinn_syousai">
+            <h2>商品情報</h2>
+            <div class="syouhinn_syousai1">
+                <div class="cs-manual-slider">
+                    <input type="radio" name="cs-slide-radio" id="cs-slide-1" checked="">
+                    <input type="radio" name="cs-slide-radio" id="cs-slide-2">
+                    <input type="radio" name="cs-slide-radio" id="cs-slide-3">
+
+                    <div class="cs-slider-viewport">
+                        <div class="cs-slider-track">
+                            <div class="cs-slide-item">
+                                <img src="images/syouhinn/童話.png" alt="童話の案内人アクリルスタンド">
+                            </div>
+                            <div class="cs-slide-item">
+                                <img src="images/syouhinn/アクスタ集合.png" alt="CD1">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cs-arrow-nav">
+                        <label for="cs-slide-2" class="cs-arrow cs-arrow-prev cs-nav-1">❮</label>
+                        <label for="cs-slide-2" class="cs-arrow cs-arrow-next cs-nav-1">❯</label>
+
+                        <label for="cs-slide-1" class="cs-arrow cs-arrow-prev cs-nav-2">❮</label>
+                        <label for="cs-slide-1" class="cs-arrow cs-arrow-next cs-nav-2">❯</label>
+                    </div>
+                    <div class="cs-dot-nav">
+                        <label for="cs-slide-1" class="cs-dot"></label>
+                        <label for="cs-slide-2" class="cs-dot"></label>
+                    </div>
+                </div>
+                <div class="syouhinn_syousai2">
+                    <p><span>アクリルスタンド/童話の案内人</span><br>￥1,650(税込)</p>
+                </div>
+            </div>
+        </div>
+        <a href="#syouhinn2" class="pagetop">
+            <div class="top_modoru"></div>
+        </a>
+    </main>
+    <footer>
+        <img src="../images/フッターロゴ.png">
+        <div class="sonota">
+            <a href="otoiawase.html" class="otoiawase">手紙</a>
+            <a href="tebiki.html">手引き</a>
+            <p>&copy;MONOPURO</p>
+        </div>
+    </footer>
+</body>
+</html>
